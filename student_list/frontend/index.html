@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">HOMEWORK 2</p>
+      <h1>Student List</h1>
+      <p class="subtitle">Manage student records with the Node.js API and MongoDB.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add a student</h2>
+      <form id="student-form">
+        <label>Full name<input id="name" name="name" placeholder="e.g. Dara Sok" required></label>
+        <label>Email<input id="email" name="email" type="email" placeholder="e.g. dara@example.com" required></label>
+        <label>Course<input id="course" name="course" placeholder="e.g. Web Development" required></label>
+        <button type="submit">Add student</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading">
+        <h2>All students</h2>
+        <button id="refresh" class="secondary" type="button">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Course</th><th>Action</th></tr></thead>
+          <tbody id="student-list"><tr><td colspan="4">Loading students...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Student List · Node.js + Express + MongoDB</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
