@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Student List</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <main class="container">
     <header>
@@ -16,9 +18,11 @@
     <section class="panel">
       <h2>Add a student</h2>
       <form id="student-form">
-        <label>Full name<input id="name" name="name" placeholder="e.g. Dara Sok" required></label>
-        <label>Email<input id="email" name="email" type="email" placeholder="e.g. dara@example.com" required></label>
-        <label>Course<input id="course" name="course" placeholder="e.g. Web Development" required></label>
+        <label>Full name<input id="name" name="name" placeholder="Write full name" required></label>
+        <label>Email<input id="email" name="email" type="email" placeholder="Write email" required></label>
+        <label>Age<input id="age" name="age" type="number" placeholder="Write age" required></label>
+        <label>Course<input id="course" name="course" placeholder="Write course" required></label>
+        <label for="Class"></label>
         <button type="submit">Add student</button>
       </form>
       <p id="message" role="status"></p>
@@ -31,13 +35,27 @@
       </div>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Name</th><th>Email</th><th>Course</th><th>Action</th></tr></thead>
-          <tbody id="student-list"><tr><td colspan="4">Loading students...</td></tr></tbody>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Age</th>
+              <th>Course</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="student-list">
+            <tr>
+              <td colspan="4">Loading students...</td>
+            </tr>
+          </tbody>
         </table>
       </div>
     </section>
     <footer>Student List · Node.js + Express + MongoDB</footer>
   </main>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
   <script src="app.js"></script>
 </body>
+
 </html>

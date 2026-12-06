@@ -1,6 +1,7 @@
 // For local development use http://localhost:5000.
 // After deploying, replace this with your API URL.
 const API_BASE_URL = 'http://localhost:5000';
+const API_URL = "/api/students";
 
 const form = document.getElementById('student-form');
 const list = document.getElementById('student-list');
